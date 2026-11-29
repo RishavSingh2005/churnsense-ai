@@ -1,0 +1,33 @@
+{
+  "leaderboard": {
+    "LogisticRegression": {
+      "cv_auc_mean": 0.8471264143479977,
+      "cv_auc_std": 0.01102695660001112
+    },
+    "RandomForest": {
+      "cv_auc_mean": 0.8421159368712761,
+      "cv_auc_std": 0.00900568440394862
+    },
+    "XGBoost": {
+      "cv_auc_mean": 0.8375554094790616,
+      "cv_auc_std": 0.010546216153125124
+    },
+    "LightGBM": {
+      "cv_auc_mean": 0.8270895385805564,
+      "cv_auc_std": 0.00748739626154368
+    },
+    "NeuralNet": {
+      "cv_auc_mean": 0.8426124924297426,
+      "cv_auc_std": 0.010739391291022728
+    }
+  },
+  "xgb_best_params": {
+    "n_estimators": 327,
+    "max_depth": 3,
+    "learning_rate": 0.028145092716060652,
+    "subsample": 0.8099025726528951,
+    "colsample_bytree": 0.7159725093210578,
+    "min_child_weight": 3,
+    "reg_lambda": 0.2801635158716261
+  }
+}

@@ -1,0 +1,76 @@
+churn_prob,explanation,email
+0.465,"Churn risk 46%. Main drivers:
+- Contract Month-to-month: raises risk (impact +0.350)
+- tenure: lowers risk (impact -0.329)
+- OnlineSecurity No: lowers risk (impact -0.207)
+- PaymentMethod Electronic check: raises risk (impact +0.133)
+- TotalCharges: lowers risk (impact -0.112)","Subject: A little thank-you from us
+
+Hi there,
+
+You have been with us for 41 months and we would love to keep making your service better. As a thank-you, we would like to offer you: Offer 15% discount to move to annual contract; Give 3 months free Tech Support.
+
+Just reply to this email to claim it.
+
+Warm regards,
+Customer Care Team"
+0.401,"Churn risk 40%. Main drivers:
+- tenure: lowers risk (impact -0.641)
+- Contract Month-to-month: raises risk (impact +0.318)
+- TotalCharges: lowers risk (impact -0.218)
+- MultipleLines No: raises risk (impact +0.131)
+- OnlineSecurity No: raises risk (impact +0.128)","Subject: A little thank-you from us
+
+Hi there,
+
+You have been with us for 61 months and we would love to keep making your service better. As a thank-you, we would like to offer you: Offer 15% discount to move to annual contract; Bundle free Online Security add-on.
+
+Just reply to this email to claim it.
+
+Warm regards,
+Customer Care Team"
+0.503,"Churn risk 50%. Main drivers:
+- Contract Month-to-month: raises risk (impact +0.337)
+- tenure: raises risk (impact +0.282)
+- MonthlyCharges: raises risk (impact +0.266)
+- OnlineSecurity No: lowers risk (impact -0.211)
+- MultipleLines No: lowers risk (impact -0.166)","Subject: A little thank-you from us
+
+Hi there,
+
+You have been with us for 10 months and we would love to keep making your service better. As a thank-you, we would like to offer you: Offer 15% discount to move to annual contract; Incentivise switch to auto-pay ($5 credit).
+
+Just reply to this email to claim it.
+
+Warm regards,
+Customer Care Team"
+0.465,"Churn risk 46%. Main drivers:
+- tenure: lowers risk (impact -0.463)
+- Contract Month-to-month: raises risk (impact +0.350)
+- avg charge per month: raises risk (impact +0.235)
+- value per service: raises risk (impact +0.178)
+- PaymentMethod Electronic check: lowers risk (impact -0.165)","Subject: A little thank-you from us
+
+Hi there,
+
+You have been with us for 45 months and we would love to keep making your service better. As a thank-you, we would like to offer you: Offer 15% discount to move to annual contract; Give 3 months free Tech Support.
+
+Just reply to this email to claim it.
+
+Warm regards,
+Customer Care Team"
+0.431,"Churn risk 43%. Main drivers:
+- tenure: lowers risk (impact -0.396)
+- Contract Month-to-month: raises risk (impact +0.316)
+- OnlineSecurity No: lowers risk (impact -0.214)
+- TotalCharges: lowers risk (impact -0.191)
+- avg charge per month: raises risk (impact +0.177)","Subject: A little thank-you from us
+
+Hi there,
+
+You have been with us for 52 months and we would love to keep making your service better. As a thank-you, we would like to offer you: Offer 15% discount to move to annual contract; Give 3 months free Tech Support.
+
+Just reply to this email to claim it.
+
+Warm regards,
+Customer Care Team"

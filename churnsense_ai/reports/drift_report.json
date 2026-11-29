@@ -1,0 +1,22 @@
+{
+  "tenure": {
+    "psi": 1.3234,
+    "status": "SEVERE drift"
+  },
+  "MonthlyCharges": {
+    "psi": 0.15,
+    "status": "moderate drift"
+  },
+  "TotalCharges": {
+    "psi": 0.0106,
+    "status": "stable"
+  },
+  "n_services": {
+    "psi": 0.0179,
+    "status": "stable"
+  },
+  "charge_drift": {
+    "psi": 0.0079,
+    "status": "stable"
+  }
+}

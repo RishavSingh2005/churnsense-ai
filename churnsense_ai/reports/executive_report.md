@@ -1,0 +1,27 @@
+# ChurnSense AI - Executive Report
+
+- Overall churn rate is 26.5% across 7,043 customers.
+- Test ROC-AUC 0.847, PR-AUC 0.659, top-10% lift 2.85x.
+- Profit-optimal threshold is 0.19 with projected profit $67,960.
+- Churn rate for gender = Female is 26.9%.
+- Churn rate for gender = Male is 26.2%.
+- Churn rate for Partner = No is 33.0%.
+- Churn rate for Partner = Yes is 19.7%.
+- Churn rate for Dependents = No is 31.3%.
+- Churn rate for Dependents = Yes is 15.5%.
+- Churn rate for PhoneService = No is 24.9%.
+- Churn rate for PhoneService = Yes is 26.7%.
+- Churn rate for MultipleLines = No is 25.0%.
+- Churn rate for MultipleLines = No phone service is 24.9%.
+- Churn rate for MultipleLines = Yes is 28.6%.
+- Churn rate for InternetService = DSL is 19.0%.
+- Churn rate for InternetService = Fiber optic is 41.9%.
+- Churn rate for InternetService = No is 7.4%.
+- Churn rate for OnlineSecurity = No is 41.8%.
+- Churn rate for OnlineSecurity = No internet service is 7.4%.
+- Churn rate for OnlineSecurity = Yes is 14.6%.
+- Churn rate for OnlineBackup = No is 39.9%.
+- Churn rate for OnlineBackup = No internet service is 7.4%.
+- Churn rate for OnlineBackup = Yes is 21.5%.
+- Churn rate for DeviceProtection = No is 39.1%.
+- Churn rate for DeviceProtection = No internet service is 7.4%.

@@ -1,0 +1,56 @@
+{
+  "roc_auc": 0.8468263194605905,
+  "pr_auc": 0.6587414042284196,
+  "brier": 0.13493062003967596,
+  "best_threshold": 0.19,
+  "max_profit": 67960.0,
+  "profit_target_everyone": 49200.0,
+  "report": {
+    "0": {
+      "precision": 0.930327868852459,
+      "recall": 0.6579710144927536,
+      "f1-score": 0.7707979626485568,
+      "support": 1035.0
+    },
+    "1": {
+      "precision": 0.4771048744460857,
+      "recall": 0.8636363636363636,
+      "f1-score": 0.6146527117031398,
+      "support": 374.0
+    },
+    "accuracy": 0.7125621007806955,
+    "macro avg": {
+      "precision": 0.7037163716492724,
+      "recall": 0.7608036890645586,
+      "f1-score": 0.6927253371758484,
+      "support": 1409.0
+    },
+    "weighted avg": {
+      "precision": 0.8100259526651036,
+      "recall": 0.7125621007806955,
+      "f1-score": 0.7293513169043511,
+      "support": 1409.0
+    }
+  },
+  "top_decile_lift": 2.8524446142093196,
+  "top_drivers": {
+    "cat__Contract_Month-to-month": 0.5776000022888184,
+    "num__tenure": 0.41130000352859497,
+    "num__value_per_service": 0.2849999964237213,
+    "cat__OnlineSecurity_No": 0.17970000207424164,
+    "cat__PaymentMethod_Electronic check": 0.16259999573230743,
+    "cat__Contract_Two year": 0.15780000388622284,
+    "num__charge_drift": 0.12229999899864197,
+    "cat__MultipleLines_No": 0.12229999899864197
+  },
+  "fairness_auc_by_group": {
+    "gender": {
+      "Male": 0.8515078481633154,
+      "Female": 0.8427817750833841
+    },
+    "SeniorCitizen": {
+      "0": 0.8476848979461971,
+      "1": 0.7888824884792627
+    }
+  }
+}

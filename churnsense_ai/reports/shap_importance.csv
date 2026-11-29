@@ -1,0 +1,21 @@
+,0
+cat__Contract_Month-to-month,0.5776303
+num__tenure,0.41132942
+num__value_per_service,0.28497124
+cat__OnlineSecurity_No,0.179683
+cat__PaymentMethod_Electronic check,0.16256613
+cat__Contract_Two year,0.1578428
+num__charge_drift,0.122336775
+cat__MultipleLines_No,0.12231144
+num__TotalCharges,0.11809238
+num__MonthlyCharges,0.10056112
+num__avg_charge_per_month,0.09738329
+cat__StreamingMovies_Yes,0.0923073
+cat__InternetService_Fiber optic,0.09049062
+cat__PaperlessBilling_No,0.080486335
+cat__StreamingTV_Yes,0.07502575
+num__no_support_fiber,0.07464859
+cat__TechSupport_No,0.068828546
+num__is_new,0.045462236
+cat__Contract_One year,0.041160204
+cat__Dependents_No,0.039184142
